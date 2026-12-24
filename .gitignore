@@ -1,0 +1,10 @@
+# personal: original photos show the room; the tour PDF has payment details
+/shirts/
+/pants/
+/jackets/
+*.pdf
+.DS_Store
+.claude/
+tools/out/
+__pycache__/
+.venv/
